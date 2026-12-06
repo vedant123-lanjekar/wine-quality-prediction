@@ -119,5 +119,10 @@ with gr.Blocks(
     gr.Markdown(
         "Developed using Python, Random Forest Machine Learning and Gradio."
     )
+import os
 
-demo.launch()
+demo.launch(
+    server_name="0.0.0.0",
+    server_port=int(os.environ.get("PORT", 10000))
+)
+
